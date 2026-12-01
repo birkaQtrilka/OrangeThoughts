@@ -29,7 +29,7 @@ export class StarfieldDirective implements OnInit, OnDestroy {
   private planetProgram!: PlanetPass;
   private christmasHat!: ChristmasHatPass;
 
-  private readonly useMist = true;
+  private readonly useMist = false;
   private readonly starsEnabled = true;
   private readonly planetEnabled = true;
   private readonly loadPerlinTexture = true;
