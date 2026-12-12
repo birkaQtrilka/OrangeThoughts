@@ -4,6 +4,7 @@ import { ProjectId } from './project-cards.constant';
 export const PROFILE_PROJECTS: Record<Profile, readonly ProjectId[]> = {
   'web-dev': [
     'internship-tible',
+    'lacul-linistii',
     'front-end',
     'networking',
     'procedural-generation',

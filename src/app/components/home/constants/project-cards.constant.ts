@@ -68,6 +68,13 @@ export const PROJECT_CARDS = [
     description: 'Educational game with a pixelated look',
     imagePath: '/assets/Images/Projects/Proposals.png',
     route: 'projects/proposals-please'
+  },
+  {
+    id: 'lacul-linistii',
+    title: 'Business website',
+    description: 'A website for a real world restaurant. Astro, Cloudflare',
+    imagePath: '/assets/Images/Projects/LaculLinistii.png',
+    route: 'projects/lacul-linistii'
   }
 ] as const;
 

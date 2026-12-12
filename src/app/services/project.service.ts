@@ -12,6 +12,7 @@ import { PROJECT_NETWORKING } from '../data/projects/networking.project';
 import { PROJECT_PROPOSALS_PLEASE } from '../data/projects/proposals-please.project';
 import { PROJECT_THE_MILLER } from '../data/projects/the-miller.project';
 import { PROJECT_FILE_WATCHER } from '../data/projects/file-watcher';
+import { PROJECT_FAMILY_BUSINESS } from '../data/projects/lacul-linistii';
 
 @Injectable({
   providedIn: 'root'
@@ -52,6 +53,7 @@ export class ProjectService {
       transform(PROJECT_PROPOSALS_PLEASE),
       transform(PROJECT_THE_MILLER),
       transform(PROJECT_FILE_WATCHER),
+      transform(PROJECT_FAMILY_BUSINESS),
 
     ];
   }
